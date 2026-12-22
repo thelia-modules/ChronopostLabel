@@ -24,16 +24,16 @@
                         <div class="col-md-4">
                             <label for="choice_status" class="form-label">{{ select_form.choice_status.vars.label }}</label>
                             <select id="choice_status" name="{{ select_form.choice_status.vars.full_name }}" class="form-select">
-                                {% for child in select_form.choice_status %}
-                                    <option value="{{ child.vars.value }}">{{ child.vars.label }}</option>
+                                {% for choice in select_form.choice_status.vars.choices %}
+                                    <option value="{{ choice.value }}">{{ choice.label }}</option>
                                 {% endfor %}
                             </select>
                         </div>
                         <div class="col-md-4 d-none" id="status-select-wrapper">
                             <label for="status_select" class="form-label">{{ select_form.status_select.vars.label }}</label>
                             <select id="status_select" name="{{ select_form.status_select.vars.full_name }}" class="form-select">
-                                {% for child in select_form.status_select %}
-                                    <option value="{{ child.vars.value }}">{{ child.vars.label }}</option>
+                                {% for choice in select_form.status_select.vars.choices %}
+                                    <option value="{{ choice.value }}">{{ choice.label }}</option>
                                 {% endfor %}
                             </select>
                         </div>
